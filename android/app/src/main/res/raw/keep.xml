@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- keeps the custom notification sounds when the release build shrinks resources -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/chime,@raw/drop,@raw/bell,@raw/ping,@raw/beeps" />
